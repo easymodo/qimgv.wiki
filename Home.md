@@ -13,4 +13,4 @@ _- compatibility with most image formats_
 
 It is still in early development, but recent builds are quite usable.
 
-**Current version is 0.24**
+**Current version is 0.34.1**
