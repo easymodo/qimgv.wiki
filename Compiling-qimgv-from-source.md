@@ -42,10 +42,6 @@ cmake ../ -DCMAKE_INSTALL_PREFIX=/usr/ -DCMAKE_INSTALL_LIBDIR=lib
 _Note: for kde blur support add `-DKDE_SUPPORT=ON` at the end ^_
 
 ```
-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr/ -DCMAKE_INSTALL_LIBDIR=lib -DKDE_SUPPORT=ON
-```
-
-```
 make -j`nproc --ignore=1`
 ```
 
