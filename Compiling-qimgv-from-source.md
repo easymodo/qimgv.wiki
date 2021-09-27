@@ -4,12 +4,19 @@ This will walk you through compiling a standard qimgv package under linux (with 
  
 We need to have this: 
 
-`gcc` >= 9.0, `git`, `cmake` >= 3.13, `qt` >= 5.14, `exiv2`, `mpv`, `opencv` (core and imgproc)
+`gcc` >= 9.0, `git`, `cmake` >= 3.13, `qt` >= 5.12, `exiv2`, `mpv`, `opencv` (core and imgproc)
 
 Below is an example for Ubuntu & Fedora. Other distros may have slightly different package names.
 
-### Ubuntu & derivatives (21.04 or later)
-     
+### Ubuntu & derivatives
+
+- 20.04
+
+```
+sudo apt install build-essential git cmake qt5-default libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc-8 g++-8
+```
+
+- 21.04 & later
 ```
 sudo apt install build-essential git cmake qtbase5-dev libqt5svg5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
 ```
