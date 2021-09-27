@@ -13,7 +13,7 @@ Below is an example for Ubuntu & Fedora. Other distros may have slightly differe
 - 20.04
 
 ```
-sudo apt install build-essential git cmake qt5-default libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc-8 g++-8
+sudo apt install build-essential git cmake qt5-default libqt5svg5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
 ```
 
 - 21.04 & later
