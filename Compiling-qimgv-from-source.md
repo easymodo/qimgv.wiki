@@ -13,12 +13,12 @@ Below is an example for Ubuntu & Fedora. Other distros may have slightly differe
 - 20.04
 
 ```
-sudo apt install build-essential git cmake qt5-default libqt5svg5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
+sudo apt install build-essential git cmake qt5-default libqt5svg5-dev qttools5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
 ```
 
 - 21.04 & later
 ```
-sudo apt install build-essential git cmake qtbase5-dev libqt5svg5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
+sudo apt install build-essential git cmake qtbase5-dev libqt5svg5-dev qttools5-dev libexiv2-dev libmpv-dev libopencv-dev kimageformat-plugins gcc g++
 ```
 Optional: `libkf5windowsystem-dev` for blur support under kde
      
