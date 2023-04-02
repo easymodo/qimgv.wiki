@@ -29,7 +29,7 @@ Enable RPMFusion [https://rpmfusion.org/Configuration](https://rpmfusion.org/Con
 It is needed for video playback (mpv), but you also can build without it. See __CMake build options__ at the end.
 
 ```
-sudo dnf install git cmake make qt5 qt5-devel gcc-c++ mpv mpv-libs-devel exiv2-devel opencv opencv-devel
+sudo dnf install git cmake make qt5-qtbase qt5-qtbase-devel qt5-qtsvg qt5-qtsvg-devel qt5-linguist gcc-c++ mpv mpv-libs-devel exiv2-devel opencv opencv-devel
 ```
 Optional: `kf5-kwindowsystem` - for blur support under kde
 		
@@ -49,7 +49,7 @@ cmake ../ -DCMAKE_INSTALL_PREFIX=/usr/ -DCMAKE_INSTALL_LIBDIR=lib
 _Note: for kde blur support add `-DKDE_SUPPORT=ON` at the end ^_
 
 ```
-make -j`nproc --ignore=1`
+make
 ```
 
 ```
