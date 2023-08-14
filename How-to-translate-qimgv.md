@@ -18,6 +18,7 @@ then click `Save` button
 
 5. Now you can start the translation process. Quick howto: 
 
-![linguist](https://github.com/easymodo/qimgv/assets/5484275/9d67de0f-81cf-42b1-a2c6-fe4b846398d7)
+![linguist](https://github.com/easymodo/qimgv/assets/5484275/3482fcb9-c6c6-4d2c-81d5-3527482393c1)
+
 
 6. After you're done, save it and send me the translated `.ts` file, either via pull request, a new issue on github or just through email (easymodofrf@gmail.com)
