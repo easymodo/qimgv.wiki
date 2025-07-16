@@ -72,6 +72,7 @@ add `-DCMAKE_INSTALL_LIBDIR:PATH=/usr/lib` to cmake command.
 | EXIV2 | ON | Support reading exif tags via `exiv2` |
 | OPENCV_SUPPORT | ON | Enables high quality scaling options |
 | KDE_SUPPORT | OFF | Use some features from KDE, like background blur |
+| USE_QT5 | ON | Prefer to build with Qt5 if it is available |
 
 Usage example:
 ```
